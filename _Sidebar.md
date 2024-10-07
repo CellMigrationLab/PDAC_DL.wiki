@@ -7,6 +7,6 @@
 - [**Artificial labeling models**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Artificial-labeling-models)
 - [**Predictions Notebook**](https://github.com/CellMigrationLab/PDAC_DL/blob/main/DL_pipeline/Live_microfluidics_predictions.ipynb)
 
-### **Tracking analysis**
+### **Track analysis**
 - [**PDAC CellTracksColab**](https://github.com/CellMigrationLab/PDAC_DL/wiki/PDAC-CellTracksColab)
 - [**Tracking datasets**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Tracking-datasets)

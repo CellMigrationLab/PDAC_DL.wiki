@@ -5,7 +5,6 @@
 - [**Deep Learning Pipeline**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Deep-Learning%E2%80%90based-Image-Analysis-Pipeline)
 - [**Segmentation models**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Segmentation-models)
 - [**Artificial labeling models**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Artificial-labeling-models)
-- [**Predictions Notebook**](https://github.com/CellMigrationLab/PDAC_DL/blob/main/DL_pipeline/Live_microfluidics_predictions.ipynb)
 
 ### **Track analysis**
 - [**PDAC CellTracksColab**](https://github.com/CellMigrationLab/PDAC_DL/wiki/PDAC-CellTracksColab)

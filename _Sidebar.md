@@ -10,3 +10,6 @@
 ### **Track analysis**
 - [**PDAC CellTracksColab**](https://github.com/CellMigrationLab/PDAC_DL/wiki/PDAC-CellTracksColab)
 - [**Tracking datasets**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Tracking-datasets)
+
+### **Simulations**
+- [**Cell attachment simulator**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Cell-attachment-simulator)

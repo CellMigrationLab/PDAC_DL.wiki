@@ -5,6 +5,8 @@ This documentation provides an explanation of a two-step process designed for au
 1.  **Segmentation of cells and saving labeled images.**
 2.  **Measurement of integrated intensities and pooling results.**
 
+Notebook location: [https://github.com/CellMigrationLab/PDAC_DL/blob/main/Analysis_scripts/cd44-HA-intensity.ipynb](https://github.com/CellMigrationLab/PDAC_DL/blob/main/Analysis_scripts/cd44-HA-intensity.ipynb)
+
 # Overview
 
 The script automates the process of:

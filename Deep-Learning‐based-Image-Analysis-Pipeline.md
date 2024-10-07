@@ -47,7 +47,7 @@ A comprehensive list of deep learning models and the training dataset utilized i
 8. **Outline Generation**:
    - The outlines of endothelial cells are generated from the predicted masks. This step is performed using [pyclesperanto](https://github.com/clEsperanto/pyclesperanto/)
 
-![image](../figures/PDAC-pipeline-01.png)
+![image](https://github.com/CellMigrationLab/PDAC_DL/blob/main/figures/PDAC-pipeline-01.png)
 
 ## Usage
 

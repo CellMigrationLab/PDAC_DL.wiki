@@ -23,6 +23,11 @@
 
 ---
 
+### **Statistical analysis**
+- [**Statistics**](https://github.com/CellMigrationLab/PDAC_DL/wiki/Statistics)
+
+---
+
 ### **Analysis scripts**
 - [**PECAM Mask Processing Tool**](https://github.com/CellMigrationLab/PDAC_DL/wiki/PECAM-Mask-Processing-Tool)
 - [**cd44 HA intesity analysis**](https://github.com/CellMigrationLab/PDAC_DL/wiki/cd44-HA-intesity-analysis)

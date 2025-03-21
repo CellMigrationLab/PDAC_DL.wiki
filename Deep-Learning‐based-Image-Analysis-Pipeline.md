@@ -1,4 +1,4 @@
-# Deep Learning-based Image Analysis Pipeline
+# FlowVision, Deep Learning-based Image Analysis Pipeline
 
 This repository contains the documentation for a deep learning-based image analysis pipeline designed for processing videos of circulating cells attaching to endothelial monolayers. The entire process is encapsulated within a Google Colab notebook, which provides a straightforward, accessible platform for conducting the analysis.
 
